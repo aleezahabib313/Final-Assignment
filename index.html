@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Form Section -->
+    <div class="form-section">
+        <h2>Enter Details</h2>
+
+        <form id="profileForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required>
+
+            <label for="title">Role / Title</label>
+            <input type="text" id="title" required>
+
+            <label for="skill">Skill Tag</label>
+            <input type="text" id="skill" required>
+
+            <button type="submit">Generate Card</button>
+
+        </form>
+    </div>
+
+    <!-- Card Preview -->
+    <div class="preview hidden" id="preview">
+
+        <h2>Card Preview</h2>
+
+        <div class="card" id="card">
+            <h3 id="cardName"></h3>
+            <h4 id="cardTitle"></h4>
+            <p id="cardSkill"></p>
+        </div>
+
+        <button id="downloadBtn">Save / Download PDF</button>
+
+    </div>
+
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
+
